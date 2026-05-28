@@ -1,0 +1,279 @@
+{
+  "type": "FeatureCollection",
+  "name": "Kerala GIS - Airports",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Willingdon Island, Kochi",
+        "aeroway": "aerodrome",
+        "icao": "VOCC",
+        "name": "Kochi Naval Airport",
+        "name:ml": "കൊച്ചി നാവിക വിമാനത്താവളം",
+        "phone": "+914842874789",
+        "source": "ourairports.com",
+        "osm_id": 1042092394,
+        "osm_type": "node",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 9.9473013,
+        "longitude": 76.2722649
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2722649,
+          9.9473013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "aerodrome:type": "international",
+        "aeroway": "aerodrome",
+        "iata": "TRV",
+        "icao": "VOTV",
+        "int_name": "Trivandrum Airport",
+        "name": "Thiruvananthapuram International Airport",
+        "name:ar": "مطار ثيروفانانثابورام الدولي",
+        "name:en": "Thiruvananthapuram International Airport",
+        "name:he": "שדה תעופה בינלאומי תירואוונתאנטפורם",
+        "name:hi": "तिरुवनंतपुरम अंतर्राष्ट्रीय विमानक्षेत्र",
+        "name:kn": "ತಿರುವನಂತಪುರಂ ಅಂತರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
+        "name:ml": "തിരുവനന്തപുരം അന്താരാഷ്ട്ര വിമാനത്താവളം",
+        "name:ru": "Международный аэропорт Тривандрам",
+        "name:ta": "திருவனந்தபுரம் பன்னாட்டு வானூர்தி நிலையம்",
+        "name:zh": "特里凡得琅国际机场",
+        "ref": "TRV",
+        "website": "https://www.adani.com/thiruvananthapuram-airport",
+        "wikidata": "Q1466205",
+        "wikipedia": "en:Trivandrum International Airport",
+        "osm_id": 22826670,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 8.4819569,
+        "longitude": 76.9196331
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9196331,
+          8.4819569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Kozhikode",
+        "aerodrome:type": "public;international",
+        "aeroway": "aerodrome",
+        "alt_name": "Karipur International Airport",
+        "iata": "CCJ",
+        "icao": "VOCL",
+        "internet_access": "yes",
+        "internet_access:fee": "yes",
+        "name": "Calicut International Airport",
+        "name:ar": "مطار كاليكوت الدولي",
+        "name:bn": "কালিকট আন্তর্জাতিক বিমানবন্দর",
+        "name:en": "Calicut International Airport",
+        "name:es": "Aeropuerto Internacional de Kozhikode",
+        "name:he": "שדה התעופה הבינלאומי קוז'יקודה",
+        "name:hi": "कालीकट अन्तर्राष्ट्रीय विमानक्षेत्र",
+        "name:kn": "ಕೋಝಿಕ್ಕೋಡ್ ಅಂತರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
+        "name:ml": "കോഴിക്കോട് അന്താരാഷ്ട്ര വിമാനത്താവളം",
+        "name:ru": "Международный аэропорт Кожикоде",
+        "name:ta": "கோழிக்கோடு சர்வதேச விமான நிலையம்",
+        "name:te": "కోజికోడ్ అంతర్జాతీయ విమానాశ్రయం",
+        "name:zh": "科泽科德国际机场",
+        "operator": "Airport Authority of India",
+        "wheelchair": "yes",
+        "wikidata": "Q573547",
+        "wikipedia": "en:Calicut International Airport",
+        "osm_id": 85000933,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 11.1363712,
+        "longitude": 75.9553327
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9553327,
+          11.1363712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Cochin",
+        "addr:country": "IN",
+        "addr:district": "Ernakulam",
+        "addr:street": "Nedumbassery",
+        "aerodrome:type": "international",
+        "aeroway": "aerodrome",
+        "alt_name": "Cochin Airport",
+        "contact:phone": "+914842610115",
+        "contact:website": "https://cial.aero",
+        "ele": "9",
+        "iata": "COK",
+        "icao": "VOCI",
+        "internet_access": "wlan",
+        "loc_name": "Nedumbassery Airport",
+        "name": "Cochin International Airport",
+        "name:ar": "مطار كوتشين الدولي",
+        "name:bn": "কোচিন আন্তর্জাতিক বিমানবন্দর",
+        "name:en": "Cochin International Airport",
+        "name:es": "Aeropuerto Internacional de Cochín",
+        "name:fa": "فرودگاه بین‌المللی کوچین",
+        "name:he": "שדה התעופה הבינלאומי קוצ'י",
+        "name:hi": "कोच्चि अंतर्राष्ट्रीय हवाई अड्डा",
+        "name:kn": "ಕೊಚ್ಚಿ ಅಂತರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
+        "name:ml": "കൊച്ചി നെടുമ്പാശ്ശേരി അന്താരാഷ്ട്ര വിമാനത്താവളം",
+        "name:pa": "ਕੋਚਿਨ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡਾ",
+        "name:ru": "Международный аэропорт Коччи",
+        "name:ta": "கொச்சி பன்னாட்டு வானூர்தி நிலையம்",
+        "name:zh": "科钦国际机场",
+        "operator": "Cochin International Airport Ltd. - CIAL",
+        "ref": "COK",
+        "reg_name": "Kochi Airport",
+        "short_name": "CIAL",
+        "wikidata": "Q592172",
+        "wikipedia": "en:Cochin International Airport",
+        "osm_id": 254099650,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 10.1544602,
+        "longitude": 76.4026587
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4026587,
+          10.1544602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "aeroway": "aerodrome",
+        "name": "Ashtamudi Seaplane Port",
+        "osm_id": 320723126,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 8.9009741,
+        "longitude": 76.5869219
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5869219,
+          8.9009741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "aeroway": "aerodrome",
+        "landuse": "military",
+        "military": "airfield",
+        "name": "Central Industrial Security Force Quaters",
+        "osm_id": 804534104,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 11.1334991,
+        "longitude": 75.9587492
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9587492,
+          11.1334991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:postcode": "670708",
+        "aerodrome:type": "international",
+        "aeroway": "aerodrome",
+        "iata": "CNN",
+        "icao": "VOKN",
+        "internet_access": "yes",
+        "internet_access:description": "Free for first 15 minutes usage. Then pay to continue.",
+        "internet_access:fee": "yes",
+        "internet_access:ssid": "Kannur Airport",
+        "name": "Kannur International Airport",
+        "name:ar": "مطار كانور الدولي",
+        "name:bn": "কণ্ণুর আন্তর্জাতিক বিমানবন্দর",
+        "name:en": "Kannur International Airport",
+        "name:es": "Aeropuerto Internacional de Kannur",
+        "name:fr": "Aéroport international de Cannanore",
+        "name:he": "שדה תעופה בינלאומי בכנור",
+        "name:hi": "कण्णूर अंतर्राष्ट्रीय हवाई अड्डा",
+        "name:ja": "カンヌール国際空港",
+        "name:kn": "ಕಣ್ಣೂರು ಅಂತರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ನಿಲ್ದಾಣ",
+        "name:ml": "കണ്ണൂർ അന്തരാഷ്ട്ര വിമാനത്താവളം",
+        "name:pa": "ਕਨੂਰ ਅੰਤਰਰਾਸ਼ਟਰੀ ਹਵਾਈ ਅੱਡਾ",
+        "name:ru": "Каннур международный аэропорт",
+        "name:ta": "கண்ணூர் பன்னாட்டு வானூர்தி நிலையம்",
+        "name:te": "కన్నూర్ అంతర్జాతీయ విమానాశ్రయం",
+        "name:zh": "坎努尔国际机场",
+        "operator": "KIAL",
+        "website": "https://www.kannurairport.aero/",
+        "wikidata": "Q3595649",
+        "wikipedia": "en:Kannur International Airport",
+        "osm_id": 805245624,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 11.9172472,
+        "longitude": 75.5444176
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5444176,
+          11.9172472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "aeroway": "aerodrome",
+        "cadet": "military",
+        "name": "NCC Airstrip",
+        "osm_id": 1030309191,
+        "osm_type": "way",
+        "category": "Airports",
+        "emoji": "✈️",
+        "latitude": 9.5218542,
+        "longitude": 77.0959386
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0959386,
+          9.5218542
+        ]
+      }
+    }
+  ]
+}

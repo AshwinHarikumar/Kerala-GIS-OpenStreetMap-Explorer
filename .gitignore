@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env*
+
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Firebase Cache & Logs
+.firebase/
+firebase-debug.log*
+
+# Agentic Coding & Environment Cache
+.agents/
+.ui-skill/
+.gemini/
+skills-lock.json
+
+# System & OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# User GIS Exports
+/exports/*.geojson
+/exports/*.csv
+/exports_google/
+

@@ -1,0 +1,6132 @@
+{
+  "type": "FeatureCollection",
+  "name": "Kerala GIS - Railway Stations",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Calicut",
+        "internet_access": "wlan",
+        "name": "Kozhikode",
+        "name:ja": "コージコード",
+        "name:ml": "കോഴിക്കോട്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CLT",
+        "train": "yes",
+        "wikidata": "Q6435240",
+        "wikipedia": "en:Kozhikode railway station",
+        "osm_id": 269201529,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.2459092,
+        "longitude": 75.7803858
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7803858,
+          11.2459092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kaniyapuram",
+        "name:ml": "കണിയാപുരം",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "KXP",
+        "wikidata": "Q63370124",
+        "osm_id": 295423775,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.5874032,
+        "longitude": 76.854403
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.854403,
+          8.5874032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Cheruvattur",
+        "name:kn": "ಚೆರುವತ್ತೂರು",
+        "name:ml": "ചെറുവത്തൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CHV",
+        "wikidata": "Q20717364",
+        "wikipedia": "en:Cheruvathur railway station",
+        "osm_id": 304281114,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.2145179,
+        "longitude": 75.154426
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.154426,
+          12.2145179
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Neyyattinkara",
+        "name:ar": "نيياتين كرا",
+        "name:en": "Neyyattinkara",
+        "name:ml": "നെയ്യാറ്റിൻകര",
+        "name:ta": "நெய்யாற்றின்கரை",
+        "name:ur": "نئیاٹین کرا",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NYY",
+        "wikidata": "Q15262230",
+        "wikipedia": "en:Neyyattinkara railway station",
+        "osm_id": 304986468,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.4100639,
+        "longitude": 77.0816275
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0816275,
+          8.4100639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Balaramapuram",
+        "name:ml": "ബാലരാമപുരം",
+        "name:ta": "பாலராமபுரம்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BRAM",
+        "wikidata": "Q63357364",
+        "osm_id": 304986485,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.429903,
+        "longitude": 77.0519047
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0519047,
+          8.429903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kappil",
+        "name:ml": "കാപ്പിൽ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KFI",
+        "wikidata": "Q58814843",
+        "wikipedia": "en:Kappil railway station",
+        "osm_id": 334641675,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.7795558,
+        "longitude": 76.6792879
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6792879,
+          8.7795558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mayyanad",
+        "name:ml": "മയ്യനാട്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MYY",
+        "wikidata": "Q18127933",
+        "wikipedia": "en:Mayyanad railway station",
+        "osm_id": 334652322,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.8380291,
+        "longitude": 76.6476808
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6476808,
+          8.8380291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kadakavur",
+        "name:ml": "കടക്കാവൂർ",
+        "name:ta": "கடக்கவூர்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KVU",
+        "wikidata": "Q20717527",
+        "wikipedia": "en:Kadakkavoor railway station",
+        "osm_id": 335560058,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.6786987,
+        "longitude": 76.7676427
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7676427,
+          8.6786987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chirayinkeezh",
+        "name:ml": "ചിറയിൻകീഴ്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CRY",
+        "wheelchair": "yes",
+        "wikidata": "Q20717380",
+        "wikipedia": "en:Chirayinkeezhu railway station",
+        "osm_id": 335560073,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.6595556,
+        "longitude": 76.7855551
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7855551,
+          8.6595556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Varkala Sivagiri",
+        "name:ml": "വർക്കല ശിവഗിരി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "VAK",
+        "wikidata": "Q16902523",
+        "wikipedia": "en:Varkala Sivagiri railway station",
+        "osm_id": 340415095,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.7406369,
+        "longitude": 76.723134
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.723134,
+          8.7406369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Chalakudy",
+        "internet_access": "no",
+        "name": "Chalakudi",
+        "name:ml": "ചാലക്കുടി",
+        "network": "IR",
+        "operator": "Indian Railways",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CKI",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q5068548",
+        "wikipedia": "en:Chalakudi railway station",
+        "osm_id": 344463079,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.3023854,
+        "longitude": 76.321561
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.321561,
+          10.3023854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Dharmadam",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "DMD",
+        "wikidata": "Q20717250",
+        "wikipedia": "en:Dharmadam railway station",
+        "osm_id": 417526603,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.7787174,
+        "longitude": 75.4632527
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4632527,
+          11.7787174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parassala",
+        "name:ml": "പാറശ്ശാല",
+        "name:ta": "பாறசாலை",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PASA",
+        "train": "yes",
+        "wikidata": "Q20718094",
+        "wikipedia": "en:Parassala railway station",
+        "osm_id": 431201162,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.3397236,
+        "longitude": 77.165665
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.165665,
+          8.3397236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Alappuzha",
+        "addr:place": "thuravoor",
+        "internet_access": "no",
+        "name": "Turavur",
+        "name:ml": "തുറവൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TUVR",
+        "wikidata": "Q20718163",
+        "wikipedia": "en:Thuravoor railway station",
+        "osm_id": 604925197,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.7749279,
+        "longitude": 76.3102752
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3102752,
+          9.7749279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Cherthala",
+        "addr:street": "Salem-Kochi-Kanyakumari Road",
+        "alt_name": "Shertalai",
+        "internet_access": "no",
+        "name": "Cherthala",
+        "name:ml": "ചേർത്തല",
+        "name:ta": "சேர்த்தலை",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SRTL",
+        "train": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q20717360",
+        "wikipedia": "en:Cherthala railway station",
+        "osm_id": 604925313,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.6912036,
+        "longitude": 76.3257168
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3257168,
+          9.6912036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kallayi",
+        "name:ml": "കല്ലായി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KUL",
+        "wikidata": "Q63358086",
+        "osm_id": 728164107,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.2338188,
+        "longitude": 75.7889536
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7889536,
+          11.2338188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Cochin Harbour Terminus",
+        "name:ml": "കൊച്ചിൻ ഹാർബർ ടെർമിനസ്",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "CHTS",
+        "wikidata": "Q5139311",
+        "wikipedia": "en:Cochin Harbour Terminus railway station",
+        "osm_id": 732425300,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9602949,
+        "longitude": 76.2676188
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2676188,
+          9.9602949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Dhanuvachapuram",
+        "name:ml": "ധനുവച്ചപുരം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "DAVM",
+        "wikidata": "Q63354849",
+        "osm_id": 979109081,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.3783066,
+        "longitude": 77.1258416
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1258416,
+          8.3783066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Amaravila",
+        "name:en": "Amaravila",
+        "name:ml": "അമരവിള",
+        "name:ta": "அமரவிளை",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "AMVA",
+        "wikidata": "Q63357291",
+        "osm_id": 979148734,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.3965301,
+        "longitude": 77.1006206
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1006206,
+          8.3965301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Nemom",
+        "name:ml": "നേമം",
+        "name:ta": "நேமம்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NEM",
+        "wikidata": "Q6991224",
+        "wikipedia": "en:Nemom railway station",
+        "osm_id": 979148803,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.4538721,
+        "longitude": 77.0104923
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0104923,
+          8.4538721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Auvaneeswaram",
+        "name:ml": "ആവണീശ്വരം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AVS",
+        "wheelchair": "yes",
+        "wikidata": "Q20311539",
+        "wikipedia": "en:Auvaneeswaram railway station",
+        "osm_id": 1083771540,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0352276,
+        "longitude": 76.8520854
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8520854,
+          9.0352276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Nadapuram road",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "NAU",
+        "wikidata": "Q20718075",
+        "wikipedia": "en:Nadapuram Road railway station",
+        "osm_id": 1093752619,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.6391882,
+        "longitude": 75.5754514
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5754514,
+          11.6391882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Kannur",
+        "name:kn": "ಕಣ್ಣೂರು",
+        "name:ml": "കണ്ണൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CAN",
+        "wikidata": "Q6364148",
+        "wikipedia": "en:Kannur railway station",
+        "osm_id": 1111404315,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.8718213,
+        "longitude": 75.3676065
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3676065,
+          11.8718213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Alappuzha",
+        "name:ml": "ആലപ്പുഴ",
+        "name:ta": "ஆலப்புழா",
+        "network": "IR",
+        "old_name": "Aleppey",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ALLP",
+        "wikidata": "Q12414346",
+        "wikipedia": "en:Alappuzha railway station",
+        "osm_id": 1126468260,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.4846528,
+        "longitude": 76.3223403
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3223403,
+          9.4846528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mararikulam",
+        "name:ml": "മാരാരിക്കുളം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MAKM",
+        "wikidata": "Q20718056",
+        "wikipedia": "en:Mararikulam railway station",
+        "osm_id": 1126468647,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.5977041,
+        "longitude": 76.3180189
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3180189,
+          9.5977041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "baby_feeding": "room",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "name": "Kasargod",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KGQ",
+        "wheelchair": "yes",
+        "wikidata": "Q6374025",
+        "wikipedia": "en:Kasaragod railway station",
+        "osm_id": 1141008004,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.4914722,
+        "longitude": 74.9877613
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9877613,
+          12.4914722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name:en": "Kazhakoottam",
+        "internet_access": "no",
+        "name": "Kazhakuttam",
+        "name:ml": "കഴക്കൂട്ടം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KZK",
+        "wikidata": "Q6381061",
+        "wikipedia": "en:Kazhakoottam railway station",
+        "osm_id": 1141008210,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.556815,
+        "longitude": 76.8727534
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8727534,
+          8.556815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Changanasseri",
+        "name:ml": "ചങ്ങനാശ്ശേരി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CGY",
+        "wikidata": "Q20717329",
+        "wikipedia": "en:Changanasseri railway station",
+        "osm_id": 1166511953,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.4488743,
+        "longitude": 76.5486688
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5486688,
+          9.4488743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tripunittura",
+        "name:ml": "തൃപ്പൂണിത്തുറ",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TRTR",
+        "wikidata": "Q18394844",
+        "wikipedia": "en:Tripunithura railway station",
+        "osm_id": 1190898883,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9497664,
+        "longitude": 76.3526309
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3526309,
+          9.9497664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Kottayam",
+        "name:ml": "കോട്ടയം",
+        "name:ta": "கோட்டயம்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KTYM",
+        "wikidata": "Q6434321",
+        "wikipedia": "en:Kottayam railway station",
+        "osm_id": 1365686053,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.5944777,
+        "longitude": 76.5322834
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5322834,
+          9.5944777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Cheppad Halt Station",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CHPD",
+        "wikidata": "Q63357750",
+        "osm_id": 1474316231,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.2330076,
+        "longitude": 76.4768113
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4768113,
+          9.2330076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Thalassery",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TLY",
+        "train": "yes",
+        "wikidata": "Q7709536",
+        "wikipedia": "en:Thalassery railway station",
+        "osm_id": 1668653265,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.7538929,
+        "longitude": 75.4923063
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4923063,
+          11.7538929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Thiruvananthapuram North",
+        "name:ml": "തിരുവനന്തപുരം നോർത്ത്",
+        "network": "IR",
+        "old_name": "Kochuveli",
+        "old_name:ml": "കൊച്ചുവേളി",
+        "old_ref": "KCVL",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TVCN",
+        "wikidata": "Q6424917",
+        "wikipedia": "en:Thiruvananthapuram North railway station",
+        "osm_id": 1670497102,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.5103341,
+        "longitude": 76.8970471
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8970471,
+          8.5103341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Elimala",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "ELM",
+        "wikidata": "Q20717331",
+        "wikipedia": "en:Ezhimala railway station",
+        "osm_id": 1685108998,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.0687284,
+        "longitude": 75.2308897
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2308897,
+          12.0687284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Valapattanam",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VAPM",
+        "wikidata": "Q20718176",
+        "wikipedia": "en:Valapattanam railway station",
+        "osm_id": 1712306275,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.9273761,
+        "longitude": 75.3463714
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3463714,
+          11.9273761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Payangadi",
+        "name:ml": "പഴയങ്ങാടി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PAZ",
+        "wikidata": "Q20718102",
+        "wikipedia": "en:Pazhayangadi railway station",
+        "osm_id": 1712306448,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.0216663,
+        "longitude": 75.2601948
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2601948,
+          12.0216663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "West Hill",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "WH",
+        "wikidata": "Q20718183",
+        "wikipedia": "en:West Hill railway station",
+        "osm_id": 1800658948,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.2851634,
+        "longitude": 75.7650382
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7650382,
+          11.2851634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Karunagappalli",
+        "internet_access": "no",
+        "name": "Karunagapalli railway station",
+        "name:ml": "കരുനാഗപ്പള്ളി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KPY",
+        "wikidata": "Q18126622",
+        "wikipedia": "en:Karunagappalli railway station",
+        "osm_id": 1890599665,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0652253,
+        "longitude": 76.5446447
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5446447,
+          9.0652253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Thiruvananthapuram Pettah",
+        "name:ml": "തിരുവനന്തപുരം പേട്ട",
+        "name:ta": "திருவனந்தபுரம் பேட்டை",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TVP",
+        "wheelchair": "yes",
+        "wikidata": "Q7785506",
+        "wikipedia": "en:Thiruvananthapuram Pettah railway station",
+        "osm_id": 1921712866,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.4950282,
+        "longitude": 76.9317754
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9317754,
+          8.4950282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Nellayi",
+        "name:ml": "നെല്ലായി",
+        "network": "IR",
+        "note": "passenger trains only",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "NYI",
+        "wikidata": "Q15261576",
+        "wikipedia": "en:Nellayi railway station",
+        "osm_id": 1964043761,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.3920267,
+        "longitude": 76.2756178
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2756178,
+          10.3920267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Muringoor",
+        "internet_access": "no",
+        "name": "Divine Nagar (Muringoor)",
+        "name:ml": "ഡിവൈൻ നഗർ (മുരിങ്ങൂർ)",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "DINR",
+        "wikidata": "Q15214169",
+        "wikipedia": "en:Divine Nagar railway station",
+        "osm_id": 1964044935,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.2857993,
+        "longitude": 76.336828
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.336828,
+          10.2857993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Koratty Angadi",
+        "internet_access": "no",
+        "name": "Koratti Angadi",
+        "name:ml": "കൊരട്ടി അങ്ങാടി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KRAN",
+        "wikidata": "Q6431443",
+        "wikipedia": "en:Koratty railway station",
+        "osm_id": 1964047074,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.2605315,
+        "longitude": 76.3566498
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3566498,
+          10.2605315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Karukkutty",
+        "name:ml": "കറുകുറ്റി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KUC",
+        "train": "yes",
+        "wikidata": "Q63354880",
+        "osm_id": 1964049064,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.2257051,
+        "longitude": 76.3737255
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3737255,
+          10.2257051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kanjikode",
+        "name:ml": "കഞ്ചിക്കോട്",
+        "name:ta": "கஞ்சிக்கோடு",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KJKD",
+        "wikidata": "Q20717531",
+        "wikipedia": "en:Kanjikode railway station",
+        "osm_id": 2057741401,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8002813,
+        "longitude": 76.7547737
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7547737,
+          10.8002813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Haripad",
+        "name:ml": "ഹരിപ്പാട്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "HAD",
+        "wheelchair": "yes",
+        "wikidata": "Q20717437",
+        "wikipedia": "en:Haripad railway station",
+        "osm_id": 2078446226,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.2777001,
+        "longitude": 76.4631904
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4631904,
+          9.2777001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Ambalapuzha",
+        "internet_access": "no",
+        "name": "Ambalappuzha",
+        "name:ml": "അമ്പലപ്പുഴ",
+        "name:ta": "அம்பலப்புழா",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AMPA",
+        "wheelchair": "yes",
+        "wikidata": "Q20312538",
+        "wikipedia": "en:Ambalappuzha railway station",
+        "osm_id": 2078446831,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.3862866,
+        "longitude": 76.3627219
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3627219,
+          9.3862866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Parali",
+        "name:ml": "പറളി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "PLL",
+        "wikidata": "Q63354720",
+        "osm_id": 2192110531,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8005431,
+        "longitude": 76.5598281
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5598281,
+          10.8005431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:country": "IN",
+        "addr:street": "Salem-Kochi-Kanyakumari Road",
+        "internet_access": "wlan",
+        "name": "Kollam Junction",
+        "name:en": "Kollam Junction",
+        "name:ml": "കൊല്ലം ജംഗ്ഷൻ",
+        "name:ta": "கொல்லம் சந்திப்பு",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "QLN",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q16021552",
+        "wikipedia": "en:Kollam Junction railway station",
+        "osm_id": 2221855608,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.8862192,
+        "longitude": 76.5954829
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5954829,
+          8.8862192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pappinisseri",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PPNS",
+        "train": "yes",
+        "wikidata": "Q63356935",
+        "osm_id": 2587684539,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.9422912,
+        "longitude": 75.3470261
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3470261,
+          11.9422912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mavelikkara",
+        "name:ml": "മാവേലിക്കര",
+        "name:ta": "மாவேலிக்கரா",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MVLK",
+        "wikidata": "Q20718057",
+        "wikipedia": "en:Mavelikara railway station",
+        "osm_id": 2917454064,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.2396519,
+        "longitude": 76.5457193
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5457193,
+          9.2396519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Thakazhy",
+        "internet_access": "no",
+        "name": "Thakazhi",
+        "name:ml": "തകഴി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "TZH",
+        "wikidata": "Q20718158",
+        "wikipedia": "en:Thakazhy railway station",
+        "osm_id": 2920456211,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.3707291,
+        "longitude": 76.4091501
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4091501,
+          9.3707291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Cherukara",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "CQA",
+        "wikidata": "Q28169971",
+        "wikipedia": "en:Cherukara railway station",
+        "osm_id": 2927293908,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.9263907,
+        "longitude": 76.2275491
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2275491,
+          10.9263907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chandera",
+        "name:ml": "ചന്തേര",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "CDRA",
+        "wikidata": "Q28169953",
+        "wikipedia": "en:Chandera railway station",
+        "osm_id": 2985949857,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.1803439,
+        "longitude": 75.1677715
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1677715,
+          12.1803439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Trikaripur",
+        "name:ml": "തൃക്കരിപ്പൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "TKQ",
+        "wikidata": "Q20718162",
+        "wikipedia": "en:Thrikaripur railway station",
+        "osm_id": 2986003369,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.1429432,
+        "longitude": 75.1755366
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1755366,
+          12.1429432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Jagannath Temple Gate",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JGE",
+        "tracks": "2",
+        "wikidata": "Q20717509",
+        "wikipedia": "en:Jaganath Temple Gate railway station",
+        "osm_id": 2989186895,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.7385768,
+        "longitude": 75.5081822
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5081822,
+          11.7385768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kumbalam",
+        "name:ml": "കുമ്പളം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KUMM",
+        "wikidata": "Q63354887",
+        "osm_id": 3290949290,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9064186,
+        "longitude": 76.3113965
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3113965,
+          9.9064186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Punnapara",
+        "internet_access": "no",
+        "name": "Punnapra",
+        "name:ml": "പുന്നപ്ര",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "PUPR",
+        "wikidata": "Q63356911",
+        "osm_id": 3296422361,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.4233973,
+        "longitude": 76.3419377
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3419377,
+          9.4233973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "kumbla",
+        "internet_access": "no",
+        "name": "Kumbla",
+        "name:kn": "ಕುಂಬಳೆ",
+        "name:ml": "കുമ്പള",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KMQ",
+        "wikidata": "Q20718013",
+        "wikipedia": "en:Kumbla railway station",
+        "osm_id": 3354326878,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.59012,
+        "longitude": 74.943609
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.943609,
+          12.59012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kannapuram",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KPQ",
+        "wikidata": "Q27962373",
+        "wikipedia": "en:Kannapuram railway station",
+        "osm_id": 3358202126,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.9839784,
+        "longitude": 75.3142351
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3142351,
+          11.9839784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mankara",
+        "name:ml": "മങ്കര",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "MNY",
+        "wikidata": "Q63354721",
+        "osm_id": 3369618037,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7720674,
+        "longitude": 76.5003726
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5003726,
+          10.7720674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kilikollur",
+        "name:ml": "കിളികൊല്ലൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KLQ",
+        "wikidata": "Q18126822",
+        "wikipedia": "en:Kilikollur railway station",
+        "osm_id": 3387672807,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9181293,
+        "longitude": 76.632618
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.632618,
+          8.9181293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Munroe Thuruthu",
+        "addr:place": "Munroe Thuruthu",
+        "addr:postcode": "691601",
+        "addr:street": "Kandramkani",
+        "alt_name": "Mundrothuruthu",
+        "description": "It is a Halt station having stops for passenger trains, memu trains and Intercity Exppress only.",
+        "internet_access": "no",
+        "name": "Munroe Thuruttu",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "MQO",
+        "wikidata": "Q18619273",
+        "wikipedia": "en:Munroe Thuruttu railway station",
+        "osm_id": 3465411545,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9945309,
+        "longitude": 76.6115842
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6115842,
+          8.9945309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Chombala",
+        "addr:postcode": "673308",
+        "internet_access": "no",
+        "name": "Mukkali",
+        "name:ml": "മുക്കാളി റെയിൽവേ സ്റ്റേഷൻ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "MUKE",
+        "wikidata": "Q28169954",
+        "wikipedia": "en:Mukkali railway station",
+        "osm_id": 3806170502,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.668562,
+        "longitude": 75.5600358
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5600358,
+          11.668562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Eravipuram",
+        "name:ml": "ഇരവിപുരം",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "IRP",
+        "wikidata": "Q18124639",
+        "osm_id": 3870665261,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.8667939,
+        "longitude": 76.6247345
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6247345,
+          8.8667939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Piravam Road",
+        "name:ml": "പിറവം റോഡ്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PVRD",
+        "wikidata": "Q20718106",
+        "wikipedia": "en:Piravam Road railway station",
+        "osm_id": 3908975509,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.8290255,
+        "longitude": 76.4555856
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4555856,
+          9.8290255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tuvvur",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "TUV",
+        "wikidata": "Q28169977",
+        "wikipedia": "en:Tuvvur railway station",
+        "osm_id": 3953234110,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.1196619,
+        "longitude": 76.2832046
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2832046,
+          11.1196619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "IR:zone": "SR",
+        "internet_access": "no",
+        "name": "Manjeshwar",
+        "name:ml": "മഞ്ചേശ്വരം",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "MJS",
+        "wikidata": "Q20718053",
+        "wikipedia": "en:Manjeshwar railway station",
+        "osm_id": 4188853021,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.7249174,
+        "longitude": 74.8873713
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8873713,
+          12.7249174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Aluva",
+        "name:ml": "ആലുവാ",
+        "network": "IR",
+        "old_name": "Alwaye",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AWY",
+        "wikidata": "Q4737588",
+        "wikipedia": "en:Aluva railway station",
+        "osm_id": 4753927424,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.1082525,
+        "longitude": 76.3566989
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3566989,
+          10.1082525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Palakkad Junction",
+        "name:ml": "പാലക്കാട് ജംഗ്ഷൻ",
+        "name:ta": "பாலக்காடு சந்திப்பு",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PGT",
+        "wheelchair": "limited",
+        "wikidata": "Q7126630",
+        "wikipedia": "en:Palakkad Junction railway station",
+        "osm_id": 4760062980,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7992965,
+        "longitude": 76.6375662
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6375662,
+          10.7992965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Shoranur Junction",
+        "name:ml": "ഷൊർണൂർ ജംഗ്ഷൻ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SRR",
+        "wheelchair": "yes",
+        "wikidata": "Q13564583",
+        "wikimedia_commons": "File:Shoranur Junction railway station-entrance 02.jpg",
+        "wikipedia": "en:Shoranur Junction railway station",
+        "osm_id": 4760062981,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7595499,
+        "longitude": 76.2719238
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2719238,
+          10.7595499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ottappalam",
+        "name:ml": "ഒറ്റപ്പാലം",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "OTP",
+        "tracks": "4",
+        "wikidata": "Q20718087",
+        "wikipedia": "en:Ottapalam railway station",
+        "osm_id": 4760062982,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7698748,
+        "longitude": 76.3776824
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3776824,
+          10.7698748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "IR:zone": "SR",
+        "internet_access": "no",
+        "name": "Walayar",
+        "name:ml": "വാളയാർ",
+        "name:ta": "வாளையார்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "WRA",
+        "wikidata": "Q24906675",
+        "wikipedia": "en:Walayar railway station",
+        "osm_id": 4760378939,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8467866,
+        "longitude": 76.8375865
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8375865,
+          10.8467866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kottikkulam",
+        "name:ml": "കോട്ടിക്കുളം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KQK",
+        "wikidata": "Q28169950",
+        "wikipedia": "en:Kotikulam railway station",
+        "osm_id": 4760378940,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.4236319,
+        "longitude": 75.0238973
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0238973,
+          12.4236319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mulagunnathukavu",
+        "name:ml": "മുളങ്ങുന്നതുകാവ്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MGK",
+        "wikidata": "Q15260202",
+        "wikipedia": "en:Mulankunnathukavu railway station",
+        "osm_id": 4760378943,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.595722,
+        "longitude": 76.2076514
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2076514,
+          10.595722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mullurcarai",
+        "name:ml": "മുള്ളൂർക്കര",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "MUC",
+        "wikidata": "Q15260213",
+        "wikipedia": "en:Mullurkara railway station",
+        "osm_id": 4760378944,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7061369,
+        "longitude": 76.2717417
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2717417,
+          10.7061369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "IR:zone": "SR",
+        "internet_access": "no",
+        "name": "Wadakancheri",
+        "name:ml": "വടക്കാഞ്ചേരി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "WKI",
+        "wikidata": "Q7958937",
+        "wikipedia": "en:Wadakkanchery railway station",
+        "osm_id": 4760378945,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.6513451,
+        "longitude": 76.2396882
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2396882,
+          10.6513451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Angamali (Kaladi)",
+        "name:ml": "അങ്കമാലി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AFK",
+        "wheelchair": "yes",
+        "wikidata": "Q4761932",
+        "wikipedia": "en:Angamaly railway station",
+        "osm_id": 4760378946,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.1837793,
+        "longitude": 76.3780765
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3780765,
+          10.1837793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Idappilly",
+        "internet_access": "no",
+        "name": "Idappalli",
+        "name:ml": "ഇടപ്പള്ളി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "IPL",
+        "wikidata": "Q5335703",
+        "wikipedia": "en:Edappally railway station",
+        "osm_id": 4760378947,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0345332,
+        "longitude": 76.298762
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.298762,
+          10.0345332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:district": "Ernakulam",
+        "addr:state": "KL",
+        "addr:street": "Xavier Arakkal Road",
+        "alt_name": "Ernakulam North",
+        "internet_access": "wlan",
+        "name": "Ernakulam Town",
+        "name:hi": "एर्नाकुलम टाउन",
+        "name:ml": "എറണാകുളം ടൗൺ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ERN",
+        "wheelchair": "limited",
+        "wikidata": "Q5392597",
+        "wikipedia": "en:Ernakulam Town railway station",
+        "osm_id": 4760378948,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9916561,
+        "longitude": 76.2863559
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2863559,
+          9.9916561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Ernakulam Junction",
+        "name:ml": "എറണാകുളം ജംഗ്ഷൻ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ERS",
+        "wheelchair": "yes",
+        "wikidata": "Q5392599",
+        "wikipedia": "en:Ernakulam Junction railway station",
+        "osm_id": 4760378949,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9690003,
+        "longitude": 76.2909524
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2909524,
+          9.9690003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Guruvayur",
+        "name:ml": "ഗുരുവായൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "GUV",
+        "wheelchair": "yes",
+        "wikidata": "Q5620574",
+        "wikipedia": "en:Guruvayur railway station",
+        "osm_id": 4760378950,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.5972429,
+        "longitude": 76.0459148
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0459148,
+          10.5972429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kalamassery",
+        "name:hi": "कलमश्शेरि",
+        "name:ml": "കളമശ്ശേരി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KLMR",
+        "wikidata": "Q63354882",
+        "osm_id": 4760503121,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0623617,
+        "longitude": 76.3272102
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3272102,
+          10.0623617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chemancheri",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "CMC",
+        "wikidata": "Q28169958",
+        "wikipedia": "en:Chemancheri railway station",
+        "osm_id": 4764007222,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.4056131,
+        "longitude": 75.7192433
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7192433,
+          11.4056131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tirunettur",
+        "name:ml": "തിരുനെട്ടുർ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "TNU",
+        "wikidata": "Q60182470",
+        "osm_id": 4824919682,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9342399,
+        "longitude": 76.3085098
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3085098,
+          9.9342399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ezhupunna",
+        "name:ml": "എഴുപുന്ന",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "EZP",
+        "osm_id": 4824919684,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.8199115,
+        "longitude": 76.3021676
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3021676,
+          9.8199115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vayalar",
+        "name:ml": "വയലാർ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "VAY",
+        "wikidata": "Q63370209",
+        "osm_id": 4824919685,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.7420079,
+        "longitude": 76.3119626
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3119626,
+          9.7420079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tiruvizha",
+        "name:ml": "തിരുവിഴ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "TRVZ",
+        "osm_id": 4824919686,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.6424476,
+        "longitude": 76.3263927
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3263927,
+          9.6424476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kalavur",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KAVR",
+        "osm_id": 4824919687,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.5679922,
+        "longitude": 76.3185589
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3185589,
+          9.5679922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tumboli",
+        "name:ml": "തുമ്പോളി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "TMPY",
+        "osm_id": 4824919688,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.5190995,
+        "longitude": 76.3218993
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3218993,
+          9.5190995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Karuvatta",
+        "name:ml": "കരുവാറ്റ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KVTA",
+        "osm_id": 4824919689,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.3166262,
+        "longitude": 76.4311191
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4311191,
+          9.3166262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chovvara",
+        "name:ml": "ചൊവ്വര",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CWR",
+        "wikidata": "Q24952180",
+        "osm_id": 4825023202,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.1329777,
+        "longitude": 76.3722718
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3722718,
+          10.1329777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vallathol Nagar",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "VTK",
+        "wikidata": "Q16902488",
+        "osm_id": 4825023203,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7317268,
+        "longitude": 76.2814904
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2814904,
+          10.7317268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vallapuzha",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "VPZ",
+        "wikidata": "Q28169966",
+        "wikipedia": "en:Vallapuzha railway station",
+        "osm_id": 4825023204,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.840537,
+        "longitude": 76.2523004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2523004,
+          10.840537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Angadipuram Raiway Station",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AAM",
+        "wikidata": "Q28164097",
+        "osm_id": 4825023206,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.981068,
+        "longitude": 76.2080659
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2080659,
+          10.981068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Thodiyappulam",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "TDPM",
+        "osm_id": 4825023207,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.1537802,
+        "longitude": 76.2687143
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2687143,
+          11.1537802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chirakkal",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "railway": "halt",
+        "ref": "CQL",
+        "tracks": "2",
+        "wikidata": "Q20717375",
+        "wikipedia": "en:Chirakkal railway station",
+        "osm_id": 4825231620,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.9107503,
+        "longitude": 75.3532553
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3532553,
+          11.9107503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chandanattop",
+        "name:ml": "ചന്ദനത്തോപ്പ്",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "CTPE",
+        "wikidata": "Q19457598",
+        "osm_id": 4825232022,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9299259,
+        "longitude": 76.6415651
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6415651,
+          8.9299259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Cheriyanad",
+        "name:ml": "ചെറിയനാട്",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "CYN",
+        "wikidata": "Q31291872",
+        "osm_id": 4825232023,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.2732942,
+        "longitude": 76.5849004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5849004,
+          9.2732942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Iringal",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "IGL",
+        "wikidata": "Q28169955",
+        "wikipedia": "en:Iringal railway station",
+        "osm_id": 4825232026,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.5486481,
+        "longitude": 75.6096009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6096009,
+          11.5486481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kaduturutty",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KDTY",
+        "osm_id": 4825232027,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.7556926,
+        "longitude": 76.4924107
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4924107,
+          9.7556926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Kureekkad",
+        "addr:postcode": "682305",
+        "internet_access": "no",
+        "name": "Chottanikkara Road",
+        "name:ml": "ചോറ്റാനിക്കര റോഡ്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KFE",
+        "train": "yes",
+        "wikidata": "Q20717384",
+        "osm_id": 4825232028,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9244744,
+        "longitude": 76.3759783
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3759783,
+          9.9244744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kanjiramattam",
+        "name:en": "Kanjiramattam",
+        "name:ml": "കാഞ്ഞിരമറ്റം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KPTM",
+        "train": "yes",
+        "wikidata": "Q63370117",
+        "osm_id": 4825232030,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.8619389,
+        "longitude": 76.4123043
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4123043,
+          9.8619389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Karakkad",
+        "name:ml": "കാരക്കാട്",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "KRKD",
+        "wikidata": "Q60182037",
+        "osm_id": 4825232031,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7820914,
+        "longitude": 76.2288775
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2288775,
+          10.7820914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kuruppanthara",
+        "name:ml": "കുറുപ്പന്തറ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "KRPP",
+        "wikidata": "Q63370119",
+        "osm_id": 4825232032,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.7350762,
+        "longitude": 76.5104911
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5104911,
+          9.7350762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Nileshwar",
+        "name:kn": "ನೀಲೇಶ್ವರ",
+        "name:ml": "നീലേശ്വരം",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "NLE",
+        "tracks": "5",
+        "wikidata": "Q20718081",
+        "wikipedia": "en:Nileshwar railway station",
+        "osm_id": 4825488164,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.2558012,
+        "longitude": 75.1357108
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1357108,
+          12.2558012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Perashshannur",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "PEU",
+        "osm_id": 4825488165,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8410094,
+        "longitude": 76.0658557
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0658557,
+          10.8410094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Payyoli",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PYOL",
+        "tracks": "2",
+        "wikidata": "Q20718100",
+        "wikipedia": "en:Payyoli railway station",
+        "osm_id": 4825488167,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.5171479,
+        "longitude": 75.6185869
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6185869,
+          11.5171479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Sasthamkotta",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "STKT",
+        "wikidata": "Q18355390",
+        "wikipedia": "en:Sasthamkotta railway station",
+        "osm_id": 4825488168,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0314647,
+        "longitude": 76.6009828
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6009828,
+          9.0314647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tikkotti",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TKT",
+        "train": "yes",
+        "wikidata": "Q63357655",
+        "osm_id": 4825488169,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.4898203,
+        "longitude": 75.6262971
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6262971,
+          11.4898203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Uppala",
+        "name:ml": "ഉപ്പള",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "UAA",
+        "tracks": "2",
+        "wikidata": "Q20718172",
+        "wikipedia": "en:Uppala railway station",
+        "osm_id": 4825488170,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.6703768,
+        "longitude": 74.9064473
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9064473,
+          12.6703768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vaikam Road",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VARD",
+        "wikidata": "Q20718173",
+        "wikipedia": "en:Vaikom Road railway station",
+        "osm_id": 4825504648,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.7778824,
+        "longitude": 76.4744489
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4744489,
+          9.7778824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vellarakkad",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "VEK",
+        "wikidata": "Q28169956",
+        "wikipedia": "en:Vellarakkad railway station",
+        "osm_id": 4825504649,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.4720695,
+        "longitude": 75.6531861
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6531861,
+          11.4720695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Veli",
+        "name:ml": "വേളി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "VELI",
+        "osm_id": 4825504650,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.5228086,
+        "longitude": 76.8827792
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8827792,
+          8.5228086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vellayil",
+        "name:ml": "വെള്ളയിൽ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "VLL",
+        "wikidata": "Q28169962",
+        "wikipedia": "en:Vellayil railway station",
+        "osm_id": 4825504651,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.2649807,
+        "longitude": 75.7740572
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7740572,
+          11.2649807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Aluva",
+        "name:hi": "आलुवा",
+        "name:ml": "ആലുവാ",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ALVA",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38476609",
+        "wikipedia": "en:Aluva metro station",
+        "osm_id": 4903755238,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.1100952,
+        "longitude": 76.3495159
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3495159,
+          10.1100952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Ambattukavu",
+        "name:hi": "अम्बाटुकाव्",
+        "name:ml": "അമ്പാട്ട്കാവ്",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AATK",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38379892",
+        "wikipedia": "en:Ambattukavu metro station",
+        "osm_id": 4903755239,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0794208,
+        "longitude": 76.3387004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3387004,
+          10.0794208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Changampuzha Park",
+        "name:hi": "चंगमपुष़ा पार्क",
+        "name:ml": "ചങ്ങമ്പുഴ പാർക്ക്",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CGPP",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38584315",
+        "wikipedia": "en:Changampuzha Park metro station",
+        "osm_id": 4903755240,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0151019,
+        "longitude": 76.3024538
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3024538,
+          10.0151019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Cochin University",
+        "name:hi": "कोच्चिन यूनिवर्सिटी",
+        "name:ml": "കൊച്ചിൻ യൂണിവേഴ്സിറ്റി",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CCUV",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38499541",
+        "wikipedia": "en:Cochin University metro station",
+        "osm_id": 4903755241,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0466793,
+        "longitude": 76.3183086
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3183086,
+          10.0466793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Companypady",
+        "name:ml": "കമ്പനിപ്പടി",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CPPY",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38389562",
+        "wikipedia": "en:Companypady metro station",
+        "osm_id": 4903755242,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0873039,
+        "longitude": 76.3425681
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3425681,
+          10.0873039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Edappally",
+        "name:hi": "इडप्पल्ली",
+        "name:ml": "ഇടപ്പള്ളി",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "EDAP",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38582577",
+        "wikipedia": "en:Edapally metro station",
+        "osm_id": 4903755243,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.025487,
+        "longitude": 76.3079848
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3079848,
+          10.025487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "JLN Stadium",
+        "name:hi": "जे०एल०एन० स्टेडियम",
+        "name:ml": "ജെ. എൽ. എൻ സ്റ്റേഡിയം",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "JLSD",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q42306467",
+        "wikipedia": "en:J. L. N. Stadium metro station",
+        "osm_id": 4903755244,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0002723,
+        "longitude": 76.2990841
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2990841,
+          10.0002723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Kalamassery Town",
+        "name:hi": "कलमशेरी टउन",
+        "name:ml": "കളമശ്ശേരി",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KLMT",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38478898",
+        "wikipedia": "en:Kalamassery metro station",
+        "osm_id": 4903755245,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0585393,
+        "longitude": 76.3221673
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3221673,
+          10.0585393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Kaloor",
+        "name:hi": "कलूर",
+        "name:ml": "കലൂർ",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KALR",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q42308815",
+        "wikipedia": "en:Kaloor metro station",
+        "osm_id": 4903755246,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9942991,
+        "longitude": 76.2916664
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2916664,
+          9.9942991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Muttom",
+        "name:hi": "मुट्टम",
+        "name:ml": "മുട്ടം",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MUTT",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38477696",
+        "wikipedia": "en:Muttom metro station",
+        "osm_id": 4903755247,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0727253,
+        "longitude": 76.3337157
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3337157,
+          10.0727253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Palarivattom",
+        "name:hi": "पालारिवट्टम",
+        "name:ml": "പാലാരിവട്ടം",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PARV",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38697682",
+        "wikipedia": "en:Palarivattom metro station",
+        "osm_id": 4903755248,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.00633,
+        "longitude": 76.3049281
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3049281,
+          10.00633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Pathadipalam",
+        "name:hi": "पत्तडिप्पालम",
+        "name:ml": "പത്തടിപ്പാലം",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PDPM",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38566574",
+        "wikipedia": "en:Pathadipalam metro station",
+        "osm_id": 4903755249,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0359805,
+        "longitude": 76.314485
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.314485,
+          10.0359805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Pulinchodu",
+        "name:ml": "പു‍ളിഞ്ചോട്",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PNCU",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q38476797",
+        "wikipedia": "en:Pulinchodu metro station",
+        "osm_id": 4903755250,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0950475,
+        "longitude": 76.3467836
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3467836,
+          10.0950475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "M. G. Road",
+        "name:hi": "एम०जी० रोड",
+        "name:ml": "എം. ജി റോഡ്",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MGRD",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q42328335",
+        "wikipedia": "en:M. G. Road metro station",
+        "osm_id": 4903755539,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9833224,
+        "longitude": 76.2824385
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2824385,
+          9.9833224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Aroor",
+        "name:ml": "അരൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "AROR",
+        "osm_id": 5038554142,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.8669162,
+        "longitude": 76.2995956
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2995956,
+          9.8669162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:street": "Lakkidi Raiway Station Road",
+        "internet_access": "no",
+        "internet_access:fee": "no",
+        "name": "Lakkiti",
+        "name:ml": "ലക്കിടി",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "railway": "station",
+        "ref": "LDY",
+        "tracks": "2",
+        "wikidata": "Q20718021",
+        "wikipedia": "en:Lakkidi railway station",
+        "osm_id": 5040661348,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7532677,
+        "longitude": 76.4342613
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4342613,
+          10.7532677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Maharaja's College",
+        "name:hi": "महाराजास् कॉलज",
+        "name:ml": "മഹാരാജാസ് കോളേജ്",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MACE",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q42343250",
+        "wikipedia": "en:Maharaja's College metro station",
+        "osm_id": 5242586671,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9733747,
+        "longitude": 76.2851082
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2851082,
+          9.9733747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Town Hall",
+        "name:ml": "ടൗണ്‍ ഹാൾ",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "old_name": "Lissie",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "LSSE",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q42308850",
+        "wikipedia": "en:Lissie metro station",
+        "osm_id": 5242586672,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9912053,
+        "longitude": 76.2884381
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2884381,
+          9.9912053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vadanamkurushshi",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "VDKS",
+        "wikidata": "Q28169965",
+        "osm_id": 5242894905,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7878759,
+        "longitude": 76.2529238
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2529238,
+          10.7878759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Punkunnam",
+        "name:ml": "പൂങ്കുന്നം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PNQ",
+        "wikidata": "Q7228736",
+        "wikipedia": "en:Punkunnam railway station",
+        "osm_id": 5243679372,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.5341403,
+        "longitude": 76.2089873
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2089873,
+          10.5341403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Trichur",
+        "internet_access": "wlan",
+        "name": "Thrissur",
+        "name:hi": "तृश्शूर",
+        "name:ml": "തൃശൂർ",
+        "name:pa": "ਤ੍ਰਿਸ਼ੂਰ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TCR",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q7798289",
+        "wikipedia": "en:Thrissur railway station",
+        "osm_id": 5243679373,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.5161402,
+        "longitude": 76.2084616
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2084616,
+          10.5161402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Kumaranallur",
+        "building": "yes",
+        "name": "Kumaranalloor",
+        "name:ml": "കുമാരനല്ലൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KFQ",
+        "wikidata": "Q60182167",
+        "osm_id": 5253929163,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.6170199,
+        "longitude": 76.5321639
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5321639,
+          9.6170199
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mulanturutti",
+        "name:ml": "മുളന്തുരുത്തി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MNTT",
+        "train": "yes",
+        "wikidata": "Q63370115",
+        "osm_id": 5253929167,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.8977739,
+        "longitude": 76.3906682
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3906682,
+          9.8977739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mannanur",
+        "name:ml": "മണ്ണന്നൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "MNUR",
+        "wikidata": "Q63354724",
+        "osm_id": 5253929168,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.7492735,
+        "longitude": 76.3243472
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3243472,
+          10.7492735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Aryankavu",
+        "name:ml": "ആര്യങ്കാവ്",
+        "name:ta": "ஆரியங்காவு",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AYV",
+        "train": "yes",
+        "wikidata": "Q20312288",
+        "wikipedia": "en:Aryankavu railway station",
+        "osm_id": 5338935821,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9811615,
+        "longitude": 77.1528919
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1528919,
+          8.9811615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "New Aryankavu",
+        "name:ml": "പുതിയ ആര്യങ്കാവ്",
+        "name:ta": "புதிய ஆரியங்காவு",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "AYVN",
+        "wikidata": "Q55074865",
+        "wikipedia": "en:New Aryankavu railway station",
+        "osm_id": 5338935825,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.955243,
+        "longitude": 77.1347453
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1347453,
+          8.955243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Edapalayam",
+        "name:ml": "എടപ്പാളയം",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "EDP",
+        "wikidata": "Q64072734",
+        "osm_id": 5338935826,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9619251,
+        "longitude": 77.1191082
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1191082,
+          8.9619251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kalthuruthy",
+        "name:ml": "കഴുത്തുരുട്ടി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KTHY",
+        "osm_id": 5338935828,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9696613,
+        "longitude": 77.0976765
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0976765,
+          8.9696613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tenmalai",
+        "name:ml": "തെന്മല",
+        "name:ta": "தென்மலை",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "TML",
+        "wikidata": "Q23074017",
+        "wikipedia": "en:Thenmala railway station",
+        "osm_id": 5338935829,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9687073,
+        "longitude": 77.0704009
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0704009,
+          8.9687073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ottakkal",
+        "name:ml": "ഒറ്റാക്കൽ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "OKL",
+        "wikidata": "Q64072321",
+        "osm_id": 5338935838,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9863793,
+        "longitude": 77.0381282
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.0381282,
+          8.9863793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Edamann",
+        "name:ml": "ഇടമൺ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "EDN",
+        "wikidata": "Q43081034",
+        "wikipedia": "en:Edamann railway station",
+        "osm_id": 5338935839,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0071677,
+        "longitude": 76.982413
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.982413,
+          9.0071677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Punalur",
+        "name:ja": "プナルアー",
+        "name:ml": "പുനലൂർ",
+        "name:ta": "புனலூர்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PUU",
+        "train": "yes",
+        "wikidata": "Q17264630",
+        "wikipedia": "en:Punalur railway station",
+        "osm_id": 5338935840,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0227095,
+        "longitude": 76.9164366
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9164366,
+          9.0227095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kuri",
+        "name:ml": "കുരി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KIF",
+        "wikidata": "Q19572558",
+        "wikipedia": "en:Kuri railway station",
+        "osm_id": 5349398113,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0350122,
+        "longitude": 76.8174355
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8174355,
+          9.0350122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kottarakara",
+        "name:ml": "കൊട്ടാരക്കര",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KKZ",
+        "wikidata": "Q18126938",
+        "wikipedia": "en:Kottarakara railway station",
+        "osm_id": 5349398263,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.0002635,
+        "longitude": 76.765871
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.765871,
+          9.0002635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ezhukone",
+        "name:ml": "എഴുകോൺ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "EKN",
+        "wheelchair": "yes",
+        "wikidata": "Q19458314",
+        "wikipedia": "en:Ezhukone railway station",
+        "osm_id": 5349398293,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.97952,
+        "longitude": 76.7153297
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7153297,
+          8.97952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kundara East",
+        "name:ml": "കുണ്ടറ കിഴക്ക്",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KFV",
+        "wikidata": "Q20718014",
+        "wikipedia": "en:Kundara East railway station",
+        "osm_id": 5349398307,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9694635,
+        "longitude": 76.6909916
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6909916,
+          8.9694635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kundara",
+        "name:ml": "കുണ്ടറ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KUV",
+        "wikidata": "Q18127006",
+        "wikipedia": "en:Kundara railway station",
+        "osm_id": 5349398323,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9602036,
+        "longitude": 76.6782297
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6782297,
+          8.9602036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Muthalamada",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MMDA",
+        "wikidata": "Q28172595",
+        "wikipedia": "en:Muthalamada railway station",
+        "osm_id": 5353162332,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.6280011,
+        "longitude": 76.7730559
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7730559,
+          10.6280011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kollengode",
+        "name:ml": "കൊല്ലങ്കോട്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KLGD",
+        "wikidata": "Q20718006",
+        "wikipedia": "en:Kollengode railway station",
+        "osm_id": 5353162378,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.6269955,
+        "longitude": 76.6989241
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6989241,
+          10.6269955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vadakannikapuram",
+        "name:ml": "വടക്കണ്ണികപുരം",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "VDK",
+        "wikidata": "Q28197612",
+        "osm_id": 5353162388,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.6395551,
+        "longitude": 76.6869347
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6869347,
+          10.6395551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Pudunagaram",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PDGM",
+        "wikidata": "Q28172594",
+        "wikipedia": "en:Pudunagaram railway station",
+        "osm_id": 5353162541,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.6860794,
+        "longitude": 76.6842465
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6842465,
+          10.6860794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Perunguzhi",
+        "name:ml": "പെരുങ്ങുഴി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PGZ",
+        "wikidata": "Q63370122",
+        "osm_id": 5764348902,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.6317315,
+        "longitude": 76.8081619
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8081619,
+          8.6317315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Trivandrum",
+        "addr:postcode": "695302",
+        "addr:street": "Murukkumpuzha",
+        "internet_access": "no",
+        "name": "Murukkampuzha",
+        "name:ml": "മുരുക്കമ്പുഴ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MQU",
+        "wikidata": "Q63370123",
+        "osm_id": 5764348915,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.6131373,
+        "longitude": 76.8304901
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.8304901,
+          8.6131373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Varkala",
+        "addr:postcode": "695318",
+        "addr:street": "Vennicode Road",
+        "internet_access": "no",
+        "name": "Akathumuri",
+        "name:ml": "അകത്തുമുറി",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "AMY",
+        "wikidata": "Q59839174",
+        "wikipedia": "en:Akathumuri railway station",
+        "osm_id": 5764349092,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.7006789,
+        "longitude": 76.7585521
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7585521,
+          8.7006789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Edavai",
+        "name:ml": "എടവി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "EVA",
+        "train": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q59839184",
+        "osm_id": 5764349127,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.7633333,
+        "longitude": 76.6974939
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6974939,
+          8.7633333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:postcode": "689121",
+        "ele": "6",
+        "internet_access": "wlan",
+        "name": "Chengannur",
+        "name:ml": "ചെങ്ങന്നൂർ",
+        "name:ta": "செங்கன்னூர்",
+        "network": "IR",
+        "operator": "SR",
+        "phone": "+91-479-2452340",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CNGR",
+        "wikidata": "Q15209398",
+        "wikipedia": "en:Chengannur railway station",
+        "osm_id": 5764349580,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.3182808,
+        "longitude": 76.6085318
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6085318,
+          9.3182808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Chingavanam",
+        "name:ml": "ചിങ്ങവനം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CGV",
+        "wikidata": "Q63370121",
+        "osm_id": 5849846549,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.5292309,
+        "longitude": 76.5253789
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5253789,
+          9.5292309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Palappuram",
+        "name:ml": "പാലപ്പുറം",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "PLPM",
+        "train": "yes",
+        "osm_id": 5995979314,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.751889,
+        "longitude": 76.398287
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.398287,
+          10.751889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Bharathappuzha",
+        "name:ml": "ഭാരതപ്പുഴ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "BPZA",
+        "wikidata": "Q63356286",
+        "osm_id": 5996104994,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.75876,
+        "longitude": 76.2893481
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2893481,
+          10.75876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Pattambi",
+        "name:ml": "പട്ടാമ്പി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PTB",
+        "train": "yes",
+        "wikidata": "Q63357936",
+        "osm_id": 5996323161,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8022383,
+        "longitude": 76.1809281
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1809281,
+          10.8022383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kodumunda",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "KODN",
+        "train": "yes",
+        "osm_id": 5996335143,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8172757,
+        "longitude": 76.1432751
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1432751,
+          10.8172757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:postcode": "679305",
+        "internet_access": "no",
+        "name": "Pallippuram",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PUM",
+        "train": "yes",
+        "wikidata": "Q63356964",
+        "osm_id": 5996349338,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8414677,
+        "longitude": 76.1124713
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1124713,
+          10.8414677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kuttippuram",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KTU",
+        "train": "yes",
+        "wikidata": "Q55616303",
+        "osm_id": 5996987921,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.845624,
+        "longitude": 76.0336891
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0336891,
+          10.845624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tirunnavaya",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TUA",
+        "train": "yes",
+        "wikidata": "Q63356910",
+        "osm_id": 5996999766,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.874985,
+        "longitude": 75.9852758
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9852758,
+          10.874985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Tirur",
+        "name:ml": "തിരൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TIR",
+        "train": "yes",
+        "wikidata": "Q7809424",
+        "osm_id": 5997006808,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.9178223,
+        "longitude": 75.9217436
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9217436,
+          10.9178223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Tanur",
+        "name:ml": "താനൂര്‍",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TA",
+        "train": "yes",
+        "wikidata": "Q20718155",
+        "osm_id": 5997026244,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.9780727,
+        "longitude": 75.8815131
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8815131,
+          10.9780727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Parappanangadi",
+        "name:ml": "പരപ്പനങ്ങാടി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PGI",
+        "train": "yes",
+        "wikidata": "Q7135755",
+        "wikipedia": "en:Parappanangadi railway station",
+        "osm_id": 5997033243,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.0476218,
+        "longitude": 75.859872
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.859872,
+          11.0476218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vallikunnu",
+        "name:ml": "വള്ളിക്കുന്ന്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VLI",
+        "train": "yes",
+        "wikidata": "Q28173094",
+        "osm_id": 5997056042,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.0924175,
+        "longitude": 75.8511454
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8511454,
+          11.0924175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kadalundi",
+        "name:ml": "കടലുണ്ടി",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KN",
+        "train": "yes",
+        "wikidata": "Q31298131",
+        "osm_id": 5997063990,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.1340426,
+        "longitude": 75.8281408
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8281408,
+          11.1340426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ferok",
+        "name:ml": "ഫറോക്ക്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "FK",
+        "train": "yes",
+        "wikidata": "Q20717348",
+        "osm_id": 5997117413,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.1759122,
+        "longitude": 75.8301877
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8301877,
+          11.1759122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Elattur",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ETR",
+        "train": "yes",
+        "wikidata": "Q28169961",
+        "osm_id": 5997379611,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.3463579,
+        "longitude": 75.741201
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.741201,
+          11.3463579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Koyilandy",
+        "fixme": "Determine what is the correct name and add all old names to appropriate tag",
+        "internet_access": "no",
+        "name": "Quilandi",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "QLD",
+        "train": "yes",
+        "wikidata": "Q20718010",
+        "wikipedia": "en:Koyilandy railway station",
+        "osm_id": 5997481091,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.4462041,
+        "longitude": 75.693369
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.693369,
+          11.4462041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mahé",
+        "name:fr": "Mahé",
+        "name:ur": "ماہے",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MAHE",
+        "train": "yes",
+        "wikidata": "Q20718052",
+        "osm_id": 5997744248,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.69899,
+        "longitude": 75.5465396
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5465396,
+          11.69899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Etakkot",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ETK",
+        "train": "yes",
+        "wikidata": "Q20717291",
+        "osm_id": 5997795441,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.8060192,
+        "longitude": 75.4437585
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4437585,
+          11.8060192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kannur South",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "CS",
+        "train": "yes",
+        "wikidata": "Q20717532",
+        "osm_id": 5997827281,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.8668901,
+        "longitude": 75.4003216
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4003216,
+          11.8668901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kulukkallur",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "KZC",
+        "wikidata": "Q28169968",
+        "osm_id": 6027883116,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8682863,
+        "longitude": 76.2389766
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2389766,
+          10.8682863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:postcode": "679325",
+        "internet_access": "no",
+        "name": "Pattikkad",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "PKQ",
+        "wikidata": "Q28169972",
+        "wikipedia": "en:Pattikkad railway station",
+        "osm_id": 6027883161,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.021187,
+        "longitude": 76.2325798
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2325798,
+          11.021187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Melattur",
+        "addr:postcode": "679326",
+        "addr:street": "School - Station Road",
+        "internet_access": "no",
+        "name": "Melattur",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "MLTR",
+        "wikidata": "Q28169975",
+        "wikipedia": "en:Melattur railway station",
+        "osm_id": 6027883178,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.0652277,
+        "longitude": 76.2727511
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2727511,
+          11.0652277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Vaniyambalam",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "VNB",
+        "wikidata": "Q28169978",
+        "wikipedia": "en:Vaniyambalam railway station",
+        "osm_id": 6027883926,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.1877298,
+        "longitude": 76.2606552
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2606552,
+          11.1877298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:postcode": "680301",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "RailTel",
+        "name": "Pudukad",
+        "name:hi": "पुतुक्काड",
+        "name:ml": "പുതുക്കാട്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PUK",
+        "train": "yes",
+        "wikidata": "Q15269006",
+        "wikipedia": "ml:പുതുക്കാട് തീവണ്ടിനിലയം",
+        "osm_id": 6031157335,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.4207845,
+        "longitude": 76.2609953
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2609953,
+          10.4207845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Mattancheri",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MTNC",
+        "train": "yes",
+        "wikidata": "Q63422698",
+        "osm_id": 6036084320,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9398956,
+        "longitude": 76.2703326
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2703326,
+          9.9398956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Kadavanthra",
+        "name:hi": "कडवान्त्र",
+        "name:ml": "കടവന്ത്ര",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q67154725",
+        "wikipedia": "en:Kadavanthra metro station",
+        "osm_id": 6777772107,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9666766,
+        "longitude": 76.2982044
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2982044,
+          9.9666766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Elamkulam",
+        "name:hi": "एलमकुलम",
+        "name:ml": "എളംകുളം",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q67170983",
+        "wikipedia": "en:Elamkulam metro station",
+        "osm_id": 6777772108,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9672669,
+        "longitude": 76.3084361
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3084361,
+          9.9672669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Thykoodam",
+        "name:hi": "थाईकूडम",
+        "name:ml": "തൈക്കൂടം",
+        "network": "Kochi Metro",
+        "network:wikidata": "Q3522910",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q67171027",
+        "wikipedia": "en:Thaikoodam metro station",
+        "osm_id": 6777772110,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9601104,
+        "longitude": 76.3237287
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3237287,
+          9.9601104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Ernakulam South",
+        "name:hi": "एर्नाकुलम साउथ",
+        "name:ml": "എറണാകുളം തെക്ക്",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q20574885",
+        "wikipedia": "en:Ernakulam South metro station",
+        "osm_id": 6777772111,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9686172,
+        "longitude": 76.2894579
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2894579,
+          9.9686172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "IR:zone": "SR",
+        "internet_access": "no",
+        "name": "Irinjalakuda",
+        "name:ml": "ഇരിഞ്ഞാലക്കുട",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "IJK",
+        "wikidata": "Q15228798",
+        "wikipedia": "en:Irinjalakuda railway station",
+        "osm_id": 6982037756,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.3406466,
+        "longitude": 76.2807861
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2807861,
+          10.3406466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Valarpadam Railway Station",
+        "name:ml": "വല്ലാർപാടം റെയിൽവേ സ്റ്റേഷൻ",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes",
+        "osm_id": 7376457360,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9876004,
+        "longitude": 76.2571486
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2571486,
+          9.9876004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ollur",
+        "name:ml": "ഒല്ലൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "OLR",
+        "train": "yes",
+        "wikidata": "Q7088393",
+        "wikipedia": "en:Ollur railway station",
+        "osm_id": 7389131341,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.4738772,
+        "longitude": 76.2370912
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2370912,
+          10.4738772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Paravur",
+        "name:ml": "പരവൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "PVU",
+        "wikidata": "Q16896420",
+        "wikipedia": "en:Paravur railway station",
+        "osm_id": 7645727619,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.8151309,
+        "longitude": 76.6693434
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6693434,
+          8.8151309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Pettah",
+        "name:hi": "पेट्टा",
+        "name:ml": "പേട്ട",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q67172500",
+        "wikipedia": "en:Pettah metro station",
+        "osm_id": 7883924233,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9524963,
+        "longitude": 76.3301852
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3301852,
+          9.9524963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Vadakkekotta",
+        "name:ml": "വടക്കേക്കോട്ട",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q113997246",
+        "wikipedia": "en:Vadakkekotta metro station",
+        "osm_id": 7944685628,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9528098,
+        "longitude": 76.339488
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.339488,
+          9.9528098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "InfoPark I Station",
+        "network": "Kochi Metro Pink Line",
+        "opening_date": "2026-12",
+        "proposed": "station",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "osm_id": 7944686345,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.0083511,
+        "longitude": 76.362724
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.362724,
+          10.0083511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "SN Junction",
+        "name:ml": "എസ്എൻ ജംഗ്ഷൻ",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q113997249",
+        "wikipedia": "en:SN Junction metro station",
+        "osm_id": 7944686562,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9546771,
+        "longitude": 76.3460351
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3460351,
+          9.9546771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Ettumanoor",
+        "name:ml": "ഏറ്റുമാനൂർ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ETM",
+        "train": "yes",
+        "wikidata": "Q20717327",
+        "wikipedia": "en:Ettumanoor railway station",
+        "osm_id": 8752579019,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.6751487,
+        "longitude": 76.5460114
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5460114,
+          9.6751487
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:postcode": "671316",
+        "addr:street": "Pallikkare",
+        "internet_access": "no",
+        "name": "Bekal Fort",
+        "name:ml": "പള്ളിക്കര",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BFR",
+        "train": "yes",
+        "wheelchair": "no",
+        "wikidata": "Q17049665",
+        "wikipedia": "en:Bekal Fort railway station",
+        "osm_id": 8802893371,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.3869169,
+        "longitude": 75.0430218
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0430218,
+          12.3869169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kottekad",
+        "name:ml": "കോട്ടേക്കാട്",
+        "name:ta": "கோட்டேக்காடு",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KTKU",
+        "train": "yes",
+        "osm_id": 9691685594,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8161738,
+        "longitude": 76.6933112
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6933112,
+          10.8161738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kanhangad",
+        "name:ml": "കാഞ്ഞങ്ങാട്",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "halt",
+        "ref": "KZE",
+        "train": "yes",
+        "osm_id": 9891743049,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.3204828,
+        "longitude": 75.0849288
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0849288,
+          12.3204828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:street": "Ponnurunni, Vyttila, Ernakulam, Kerala 682020, India",
+        "name": "Ernakulam D Cabin",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "ERSD",
+        "train": "yes",
+        "wheelchair": "no",
+        "osm_id": 9924628170,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9799466,
+        "longitude": 76.3022282
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3022282,
+          9.9799466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vadakara railway station",
+        "name:ml": "വടകര റെയിൽവേ സ്റ്റേഷൻ",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BDJ",
+        "tracks": "3",
+        "train": "yes",
+        "osm_id": 9952795715,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.5939512,
+        "longitude": 75.5870297
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5870297,
+          11.5939512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "wlan",
+        "name": "Kayamkulam Junction",
+        "name:ml": "കായംകുളം ജങ്ഷൻ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KYJ",
+        "train": "yes",
+        "wikidata": "Q16660254",
+        "wikipedia": "en:Kayamkulam Junction railway station",
+        "osm_id": 10038508356,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.1813015,
+        "longitude": 76.5121004
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5121004,
+          9.1813015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Amalanagar",
+        "name:ml": "അമല നഗർ",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "AMLR",
+        "wheelchair": "no",
+        "wikidata": "Q63357847",
+        "osm_id": 10252989480,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.5620859,
+        "longitude": 76.1721993
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.1721993,
+          10.5620859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nilambur Road",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "NIL",
+        "wikidata": "Q28169979",
+        "wikipedia": "en:Nilambur Road railway station",
+        "osm_id": 10252989481,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 11.278811,
+        "longitude": 76.2538451
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2538451,
+          11.278811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "alt_name": "Trivandrum Central",
+        "departures_board": "realtime",
+        "departures_board:speech_output": "no",
+        "internet_access": "wlan",
+        "name": "Thiruvananthapuram Central",
+        "name:hi": "तिरुवनंतपुरम सेंट्रल",
+        "name:ml": "തിരുവനന്തപുരം സെൻട്രൽ",
+        "name:ta": "திருவனந்தபுரம் சென்ட்ரல்",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TVC",
+        "train": "yes",
+        "wikidata": "Q3531123",
+        "wikipedia": "en:Thiruvananthapuram Central railway station",
+        "osm_id": 10255800219,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.4870167,
+        "longitude": 76.9526408
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9526408,
+          8.4870167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Perinad",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "PRND",
+        "osm_id": 10255800220,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 8.9486074,
+        "longitude": 76.6206762
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6206762,
+          8.9486074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "addr:city": "Oachira",
+        "addr:housenumber": "Ochira Railway Station Rd",
+        "addr:postcode": "690533",
+        "internet_access": "no",
+        "name": "Ochira",
+        "name:ml": "ഓച്ചിറ",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "OCR",
+        "train": "yes",
+        "wikidata": "Q18619296",
+        "wikipedia": "en:Ochira railway station",
+        "osm_id": 10255800221,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.1318373,
+        "longitude": 76.5251596
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5251596,
+          9.1318373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kaladi",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "KLADI",
+        "osm_id": 10255800222,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.1653287,
+        "longitude": 76.4275746
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4275746,
+          10.1653287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "no",
+        "name": "Kalanad",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "KLAD",
+        "wikidata": "Q28169948",
+        "wikipedia": "en:Kalanad railway station",
+        "osm_id": 10255800223,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 12.4677498,
+        "longitude": 74.9983796
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9983796,
+          12.4677498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Thiruvalla",
+        "name:ml": "തിരുവല്ല",
+        "network": "IR",
+        "operator": "SR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TRVL",
+        "train": "yes",
+        "wikidata": "Q15637877",
+        "wikimedia_commons": "Category:Tiruvalla railway station",
+        "wikipedia": "en:Tiruvalla railway station",
+        "osm_id": 10574432905,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.3925672,
+        "longitude": 76.5798493
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.5798493,
+          9.3925672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kulukkallur Railway Station (കുലുക്കല്ലൂർ റെയിൽവേ സ്റ്റേഷൻ)",
+        "public_transport": "station",
+        "railway": "station",
+        "train": "yes",
+        "osm_id": 11107403358,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 10.8681881,
+        "longitude": 76.2392087
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2392087,
+          10.8681881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "internet_access": "yes",
+        "name": "Thrippunithura Terminal",
+        "name:ml": "തൃപ്പൂണിത്തുറ ടെർമിനൽ",
+        "network": "Kochi Metro",
+        "note": "Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/11/08)",
+        "operator": "Kochi Metro Rail Limited",
+        "public_transport": "station",
+        "railway": "station",
+        "start_date": "2024-03-06",
+        "station": "subway",
+        "subway": "yes",
+        "tactile_paving": "yes",
+        "toilets:wheelchair": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q124759251",
+        "wikipedia": "en:Thrippunithura Terminal metro station",
+        "osm_id": 11699277186,
+        "osm_type": "node",
+        "category": "Railway Stations",
+        "emoji": "🚆",
+        "latitude": 9.9505728,
+        "longitude": 76.3517236
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3517236,
+          9.9505728
+        ]
+      }
+    }
+  ]
+}
